@@ -1,0 +1,3 @@
+{"meter_id": "LIVE-01", "seq": "18", "ts": "36", "flow_lpm": "0.0", "total_l": "1.35", "sig": "a54e7d516f1c31a9ee61fd1a56a715a3dc7df71dbf40cd8fd08b26f7facea797"}
+{"meter_id": "LIVE-99", "seq": "23", "ts": "46", "flow_lpm": "6.0", "total_l": "2.15", "sig": "0000000000000000000000000000000000000000000000000000000000000000"}
+{"meter_id": "LIVE-01", "seq": "34", "ts": "66", "flow_lpm": "5.62", "total_l": "52.93", "sig": "8eaa6607795026b25deada63ef4e8247e69e23006398268e5046f0cfb80cfffc"}
